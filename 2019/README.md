@@ -2710,6 +2710,7 @@ use after free.
 - [CrowTheArchfiend/RTCore64-probe](https://github.com/CrowTheArchfiend/RTCore64-probe)	<img alt="forks" src="https://img.shields.io/github/forks/CrowTheArchfiend/RTCore64-probe">	<img alt="stars" src="https://img.shields.io/github/stars/CrowTheArchfiend/RTCore64-probe">
 - [VortexCry-Organization/VortexCry-Ransomware-Release](https://github.com/VortexCry-Organization/VortexCry-Ransomware-Release)	<img alt="forks" src="https://img.shields.io/github/forks/VortexCry-Organization/VortexCry-Ransomware-Release">	<img alt="stars" src="https://img.shields.io/github/stars/VortexCry-Organization/VortexCry-Ransomware-Release">
 - [Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE](https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE)	<img alt="forks" src="https://img.shields.io/github/forks/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE">	<img alt="stars" src="https://img.shields.io/github/stars/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE">
+- [00xAuto/RTCore64.sys-CVE-2019-16098-Writeup](https://github.com/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/00xAuto/RTCore64.sys-CVE-2019-16098-Writeup">
 
 ---
 ## CVE-2019-1609 (2019-03-08T20:29:00)
