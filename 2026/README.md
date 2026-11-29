@@ -81,6 +81,8 @@
 - [seguridadentrerios/CVE-2026-99362](https://github.com/seguridadentrerios/CVE-2026-99362)	<img alt="forks" src="https://img.shields.io/github/forks/seguridadentrerios/CVE-2026-99362">	<img alt="stars" src="https://img.shields.io/github/stars/seguridadentrerios/CVE-2026-99362">
 - [suominen/CVE-2026-99362](https://github.com/suominen/CVE-2026-99362)	<img alt="forks" src="https://img.shields.io/github/forks/suominen/CVE-2026-99362">	<img alt="stars" src="https://img.shields.io/github/stars/suominen/CVE-2026-99362">
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-99362-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-99362-audit">
+- [Anhydrite/nfs2root](https://github.com/Anhydrite/nfs2root)	<img alt="forks" src="https://img.shields.io/github/forks/Anhydrite/nfs2root">	<img alt="stars" src="https://img.shields.io/github/stars/Anhydrite/nfs2root">
+- [al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo)	<img alt="forks" src="https://img.shields.io/github/forks/al00000000al/nfs2root_demo">	<img alt="stars" src="https://img.shields.io/github/stars/al00000000al/nfs2root_demo">
 
 ---
 ## CVE-2026-99320 ()
@@ -1220,6 +1222,7 @@
 > 
 - [songzzzz/CVE-2026-8933](https://github.com/songzzzz/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/songzzzz/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/songzzzz/CVE-2026-8933">
 - [yifengchen-cc/CVE-2026-8933](https://github.com/yifengchen-cc/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/yifengchen-cc/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/yifengchen-cc/CVE-2026-8933">
+- [d4ytox/CVE-2026-8933](https://github.com/d4ytox/CVE-2026-8933)	<img alt="forks" src="https://img.shields.io/github/forks/d4ytox/CVE-2026-8933">	<img alt="stars" src="https://img.shields.io/github/stars/d4ytox/CVE-2026-8933">
 
 ---
 ## CVE-2026-89324 ()
@@ -13316,6 +13319,7 @@
 - [razureink/cve-2026-21509-office_security_bypass_reproduction](https://github.com/razureink/cve-2026-21509-office_security_bypass_reproduction)	<img alt="forks" src="https://img.shields.io/github/forks/razureink/cve-2026-21509-office_security_bypass_reproduction">	<img alt="stars" src="https://img.shields.io/github/stars/razureink/cve-2026-21509-office_security_bypass_reproduction">
 - [YoussefMami/CVE2026_21509](https://github.com/YoussefMami/CVE2026_21509)	<img alt="forks" src="https://img.shields.io/github/forks/YoussefMami/CVE2026_21509">	<img alt="stars" src="https://img.shields.io/github/stars/YoussefMami/CVE2026_21509">
 - [maxprog-svg/CVE-2026-21509](https://github.com/maxprog-svg/CVE-2026-21509)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-21509">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-21509">
+- [debugactiveprocess/MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace)	<img alt="forks" src="https://img.shields.io/github/forks/debugactiveprocess/MaldocTrace">	<img alt="stars" src="https://img.shields.io/github/stars/debugactiveprocess/MaldocTrace">
 
 ---
 ## CVE-2026-21508 ()
@@ -16627,6 +16631,11 @@
 - [al4n4n/CVE-2026-118306](https://github.com/al4n4n/CVE-2026-118306)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/CVE-2026-118306">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/CVE-2026-118306">
 
 ---
+## CVE-2026-11824 ()
+> 
+- [googlesky/CVE-2026-11824](https://github.com/googlesky/CVE-2026-11824)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-11824">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-11824">
+
+---
 ## CVE-2026-118238 ()
 > 
 - [Cushz/CVE-2026-118238](https://github.com/Cushz/CVE-2026-118238)	<img alt="forks" src="https://img.shields.io/github/forks/Cushz/CVE-2026-118238">	<img alt="stars" src="https://img.shields.io/github/stars/Cushz/CVE-2026-118238">
@@ -17510,6 +17519,11 @@
 ## CVE-2026-11119 ()
 > 
 - [George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption](https://github.com/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption)	<img alt="forks" src="https://img.shields.io/github/forks/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption">	<img alt="stars" src="https://img.shields.io/github/stars/George0Papasotiriou/CVE-2026-11119-Padding-Oracle-Attack-on-CBC-Mode-Encryption">
+
+---
+## CVE-2026-111183 ()
+> 
+- [googlesky/CVE-2026-111183](https://github.com/googlesky/CVE-2026-111183)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-111183">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-111183">
 
 ---
 ## CVE-2026-11118 ()
