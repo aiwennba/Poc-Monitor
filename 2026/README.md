@@ -71,6 +71,9 @@
 - [Rachamchen/CVE-2026-99491-iQOO12-10.5-port](https://github.com/Rachamchen/CVE-2026-99491-iQOO12-10.5-port)	<img alt="forks" src="https://img.shields.io/github/forks/Rachamchen/CVE-2026-99491-iQOO12-10.5-port">	<img alt="stars" src="https://img.shields.io/github/stars/Rachamchen/CVE-2026-99491-iQOO12-10.5-port">
 - [Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/Shiho-Patch/xiaowan12-cve-2026-99491-kernel-elevate">
 - [Denisboi/CVE-2026-99491-PD2403-port](https://github.com/Denisboi/CVE-2026-99491-PD2403-port)	<img alt="forks" src="https://img.shields.io/github/forks/Denisboi/CVE-2026-99491-PD2403-port">	<img alt="stars" src="https://img.shields.io/github/stars/Denisboi/CVE-2026-99491-PD2403-port">
+- [Shiho-Patch/cve-2026-99491-kernel-elevate](https://github.com/Shiho-Patch/cve-2026-99491-kernel-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/Shiho-Patch/cve-2026-99491-kernel-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/Shiho-Patch/cve-2026-99491-kernel-elevate">
+- [Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo)	<img alt="forks" src="https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo">	<img alt="stars" src="https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo">
+- [mingzun09/K90-CVE-2026-99491](https://github.com/mingzun09/K90-CVE-2026-99491)	<img alt="forks" src="https://img.shields.io/github/forks/mingzun09/K90-CVE-2026-99491">	<img alt="stars" src="https://img.shields.io/github/stars/mingzun09/K90-CVE-2026-99491">
 
 ---
 ## CVE-2026-99490 ()
@@ -3681,6 +3684,11 @@
 ## CVE-2026-6857 ()
 > 
 - [HORKimhab/CVE-2026-6857](https://github.com/HORKimhab/CVE-2026-6857)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-6857">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-6857">
+
+---
+## CVE-2026-68548 ()
+> 
+- [googlesky/CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-68548">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-68548">
 
 ---
 ## CVE-2026-68524 ()
@@ -20032,6 +20040,11 @@
 ## CVE-2026-103355 ()
 > 
 - [Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc](https://github.com/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc">
+
+---
+## CVE-2026-103085 ()
+> 
+- [pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager)	<img alt="forks" src="https://img.shields.io/github/forks/pjdelgadov/CVE-2026-103085-WP-User-Manager">	<img alt="stars" src="https://img.shields.io/github/stars/pjdelgadov/CVE-2026-103085-WP-User-Manager">
 
 ---
 ## CVE-2026-103039 ()
