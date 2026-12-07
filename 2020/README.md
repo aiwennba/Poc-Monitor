@@ -6156,6 +6156,7 @@
 ## CVE-2020-0452 ()
 > 
 - [Saral-09/cve-2020-0452-libexif-analysis](https://github.com/Saral-09/cve-2020-0452-libexif-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Saral-09/cve-2020-0452-libexif-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Saral-09/cve-2020-0452-libexif-analysis">
+- [ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452](https://github.com/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452)	<img alt="forks" src="https://img.shields.io/github/forks/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452">	<img alt="stars" src="https://img.shields.io/github/stars/ShaikUsaf/external_libexif_AOSP10_CVE-2020-0452">
 
 ---
 ## CVE-2020-0427 (2020-09-17T19:15:00)
