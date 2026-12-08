@@ -476,6 +476,7 @@
 - [uartu0/nodejshell](https://github.com/uartu0/nodejshell)	<img alt="forks" src="https://img.shields.io/github/forks/uartu0/nodejshell">	<img alt="stars" src="https://img.shields.io/github/stars/uartu0/nodejshell">
 - [turnernator1/Node.js-CVE-2017-5941](https://github.com/turnernator1/Node.js-CVE-2017-5941)	<img alt="forks" src="https://img.shields.io/github/forks/turnernator1/Node.js-CVE-2017-5941">	<img alt="stars" src="https://img.shields.io/github/stars/turnernator1/Node.js-CVE-2017-5941">
 - [DLL00P/CVE-2017-5941](https://github.com/DLL00P/CVE-2017-5941)	<img alt="forks" src="https://img.shields.io/github/forks/DLL00P/CVE-2017-5941">	<img alt="stars" src="https://img.shields.io/github/stars/DLL00P/CVE-2017-5941">
+- [f4dee-backup/CVE-2017-5941](https://github.com/f4dee-backup/CVE-2017-5941)	<img alt="forks" src="https://img.shields.io/github/forks/f4dee-backup/CVE-2017-5941">	<img alt="stars" src="https://img.shields.io/github/stars/f4dee-backup/CVE-2017-5941">
 
 ---
 ## CVE-2017-5929 ()
