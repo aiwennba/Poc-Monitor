@@ -4878,6 +4878,7 @@
 - [HelgeSverre/livewire-honeypot](https://github.com/HelgeSverre/livewire-honeypot)	<img alt="forks" src="https://img.shields.io/github/forks/HelgeSverre/livewire-honeypot">	<img alt="stars" src="https://img.shields.io/github/stars/HelgeSverre/livewire-honeypot">
 - [GustavoLopreto/cve-2025-54068-vuln-intel](https://github.com/GustavoLopreto/cve-2025-54068-vuln-intel)	<img alt="forks" src="https://img.shields.io/github/forks/GustavoLopreto/cve-2025-54068-vuln-intel">	<img alt="stars" src="https://img.shields.io/github/stars/GustavoLopreto/cve-2025-54068-vuln-intel">
 - [luisdalmolin/recon-test-livewire](https://github.com/luisdalmolin/recon-test-livewire)	<img alt="forks" src="https://img.shields.io/github/forks/luisdalmolin/recon-test-livewire">	<img alt="stars" src="https://img.shields.io/github/stars/luisdalmolin/recon-test-livewire">
+- [hashgraph-online/cve-2025-54068-livewire-kleptoparasite](https://github.com/hashgraph-online/cve-2025-54068-livewire-kleptoparasite)	<img alt="forks" src="https://img.shields.io/github/forks/hashgraph-online/cve-2025-54068-livewire-kleptoparasite">	<img alt="stars" src="https://img.shields.io/github/stars/hashgraph-online/cve-2025-54068-livewire-kleptoparasite">
 
 ---
 ## CVE-2025-53964 ()
