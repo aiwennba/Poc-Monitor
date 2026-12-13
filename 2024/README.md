@@ -9957,6 +9957,7 @@ See the release notes (https://confluence.atlassian.com/doc/confluence-release-n
 - [ghs053020-stack/cve-2024-21626-ctf](https://github.com/ghs053020-stack/cve-2024-21626-ctf)	<img alt="forks" src="https://img.shields.io/github/forks/ghs053020-stack/cve-2024-21626-ctf">	<img alt="stars" src="https://img.shields.io/github/stars/ghs053020-stack/cve-2024-21626-ctf">
 - [GjerdanKashmiri/leakyvessels_reproduction_mitigation](https://github.com/GjerdanKashmiri/leakyvessels_reproduction_mitigation)	<img alt="forks" src="https://img.shields.io/github/forks/GjerdanKashmiri/leakyvessels_reproduction_mitigation">	<img alt="stars" src="https://img.shields.io/github/stars/GjerdanKashmiri/leakyvessels_reproduction_mitigation">
 - [n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626](https://github.com/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626)	<img alt="forks" src="https://img.shields.io/github/forks/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626">	<img alt="stars" src="https://img.shields.io/github/stars/n3d-d3v/Multi-Tenant-FaaS-Security-Lab-CVE-2024-21626">
+- [prasanna3072/cve-2024-21626-project](https://github.com/prasanna3072/cve-2024-21626-project)	<img alt="forks" src="https://img.shields.io/github/forks/prasanna3072/cve-2024-21626-project">	<img alt="stars" src="https://img.shields.io/github/stars/prasanna3072/cve-2024-21626-project">
 
 ---
 ## CVE-2024-21591 (2024-01-12T01:15:00)
