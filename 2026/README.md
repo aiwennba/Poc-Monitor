@@ -2198,6 +2198,7 @@
 ## CVE-2026-83529 ()
 > 
 - [im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-83529-FEU">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-83529-FEU">
+- [theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit](https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit">
 
 ---
 ## CVE-2026-8347 ()
@@ -16958,9 +16959,19 @@
 - [piecar21/CVE-2026-1277](https://github.com/piecar21/CVE-2026-1277)	<img alt="forks" src="https://img.shields.io/github/forks/piecar21/CVE-2026-1277">	<img alt="stars" src="https://img.shields.io/github/stars/piecar21/CVE-2026-1277">
 
 ---
+## CVE-2026-127507 ()
+> 
+- [dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-127507">
+- [achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127507">
+- [Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-127507-oracle24shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-127507-oracle24shell-audit">
+- [bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/bdziyi/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/bdziyi/CVE-2026-127507">
+- [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507">
+
+---
 ## CVE-2026-127227 ()
 > 
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)	<img alt="forks" src="https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide">	<img alt="stars" src="https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide">
+- [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-127227">
 
 ---
 ## CVE-2026-127222 ()
@@ -18552,6 +18563,8 @@
 - [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/achilles-heel">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/achilles-heel">
 - [grgnes/PoC-CVE-2026-114938](https://github.com/grgnes/PoC-CVE-2026-114938)	<img alt="forks" src="https://img.shields.io/github/forks/grgnes/PoC-CVE-2026-114938">	<img alt="stars" src="https://img.shields.io/github/stars/grgnes/PoC-CVE-2026-114938">
 - [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)	<img alt="forks" src="https://img.shields.io/github/forks/Oviainc/java4shell-check-ovia-inc">	<img alt="stars" src="https://img.shields.io/github/stars/Oviainc/java4shell-check-ovia-inc">
+- [sg-demo/java4shell-advisory](https://github.com/sg-demo/java4shell-advisory)	<img alt="forks" src="https://img.shields.io/github/forks/sg-demo/java4shell-advisory">	<img alt="stars" src="https://img.shields.io/github/stars/sg-demo/java4shell-advisory">
+- [Vajhra/npm-patcher](https://github.com/Vajhra/npm-patcher)	<img alt="forks" src="https://img.shields.io/github/forks/Vajhra/npm-patcher">	<img alt="stars" src="https://img.shields.io/github/stars/Vajhra/npm-patcher">
 
 ---
 ## CVE-2026-114820 ()
