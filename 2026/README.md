@@ -7715,6 +7715,11 @@
 - [isaca0315/CVE-2026-44578-next-js-ssrf](https://github.com/isaca0315/CVE-2026-44578-next-js-ssrf)	<img alt="forks" src="https://img.shields.io/github/forks/isaca0315/CVE-2026-44578-next-js-ssrf">	<img alt="stars" src="https://img.shields.io/github/stars/isaca0315/CVE-2026-44578-next-js-ssrf">
 
 ---
+## CVE-2026-44573 ()
+> 
+- [CrashizVok/CVE-2026-44573](https://github.com/CrashizVok/CVE-2026-44573)	<img alt="forks" src="https://img.shields.io/github/forks/CrashizVok/CVE-2026-44573">	<img alt="stars" src="https://img.shields.io/github/stars/CrashizVok/CVE-2026-44573">
+
+---
 ## CVE-2026-4447 ()
 > 
 - [blackhatlegend/CVE-2026-4447](https://github.com/blackhatlegend/CVE-2026-4447)	<img alt="forks" src="https://img.shields.io/github/forks/blackhatlegend/CVE-2026-4447">	<img alt="stars" src="https://img.shields.io/github/stars/blackhatlegend/CVE-2026-4447">
@@ -15246,6 +15251,11 @@
 - [comthompson30/CVE-2026-1490](https://github.com/comthompson30/CVE-2026-1490)	<img alt="forks" src="https://img.shields.io/github/forks/comthompson30/CVE-2026-1490">	<img alt="stars" src="https://img.shields.io/github/stars/comthompson30/CVE-2026-1490">
 
 ---
+## CVE-2026-148969 ()
+> 
+- [wawdaneshankar/CVE-2026-148969](https://github.com/wawdaneshankar/CVE-2026-148969)	<img alt="forks" src="https://img.shields.io/github/forks/wawdaneshankar/CVE-2026-148969">	<img alt="stars" src="https://img.shields.io/github/stars/wawdaneshankar/CVE-2026-148969">
+
+---
 ## CVE-2026-14894 ()
 > 
 - [1beelze/CVE-2026-14894](https://github.com/1beelze/CVE-2026-14894)	<img alt="forks" src="https://img.shields.io/github/forks/1beelze/CVE-2026-14894">	<img alt="stars" src="https://img.shields.io/github/stars/1beelze/CVE-2026-14894">
@@ -15364,6 +15374,8 @@
 - [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)	<img alt="forks" src="https://img.shields.io/github/forks/HoneyWhiteCloud/DirtyWrap-Android">	<img alt="stars" src="https://img.shields.io/github/stars/HoneyWhiteCloud/DirtyWrap-Android">
 - [The-DevOps-Daily/dirty-wrap-check](https://github.com/The-DevOps-Daily/dirty-wrap-check)	<img alt="forks" src="https://img.shields.io/github/forks/The-DevOps-Daily/dirty-wrap-check">	<img alt="stars" src="https://img.shields.io/github/stars/The-DevOps-Daily/dirty-wrap-check">
 - [durck/dirtywrap-go](https://github.com/durck/dirtywrap-go)	<img alt="forks" src="https://img.shields.io/github/forks/durck/dirtywrap-go">	<img alt="stars" src="https://img.shields.io/github/stars/durck/dirtywrap-go">
+- [BusyBox13/CVE-2026-145930](https://github.com/BusyBox13/CVE-2026-145930)	<img alt="forks" src="https://img.shields.io/github/forks/BusyBox13/CVE-2026-145930">	<img alt="stars" src="https://img.shields.io/github/stars/BusyBox13/CVE-2026-145930">
+- [kevinnassery/dirty-wrap-rocky-report](https://github.com/kevinnassery/dirty-wrap-rocky-report)	<img alt="forks" src="https://img.shields.io/github/forks/kevinnassery/dirty-wrap-rocky-report">	<img alt="stars" src="https://img.shields.io/github/stars/kevinnassery/dirty-wrap-rocky-report">
 
 ---
 ## CVE-2026-14593 ()
@@ -16887,6 +16899,7 @@
 > 
 - [Sable-Research/CVE-2026-131524-Exploit](https://github.com/Sable-Research/CVE-2026-131524-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Exploit">
 - [pjcampbe11/asaftd-vpn-detection](https://github.com/pjcampbe11/asaftd-vpn-detection)	<img alt="forks" src="https://img.shields.io/github/forks/pjcampbe11/asaftd-vpn-detection">	<img alt="stars" src="https://img.shields.io/github/stars/pjcampbe11/asaftd-vpn-detection">
+- [MrMusaaa/cve-2026-131524-recon](https://github.com/MrMusaaa/cve-2026-131524-recon)	<img alt="forks" src="https://img.shields.io/github/forks/MrMusaaa/cve-2026-131524-recon">	<img alt="stars" src="https://img.shields.io/github/stars/MrMusaaa/cve-2026-131524-recon">
 
 ---
 ## CVE-2026-13152 ()
@@ -17926,6 +17939,7 @@
 - [sweetpotatohack/CVE-2026-123007](https://github.com/sweetpotatohack/CVE-2026-123007)	<img alt="forks" src="https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-123007">	<img alt="stars" src="https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-123007">
 - [oflavioc/nginx2root](https://github.com/oflavioc/nginx2root)	<img alt="forks" src="https://img.shields.io/github/forks/oflavioc/nginx2root">	<img alt="stars" src="https://img.shields.io/github/stars/oflavioc/nginx2root">
 - [Vajhra/npm-patcher](https://github.com/Vajhra/npm-patcher)	<img alt="forks" src="https://img.shields.io/github/forks/Vajhra/npm-patcher">	<img alt="stars" src="https://img.shields.io/github/stars/Vajhra/npm-patcher">
+- [NafiGit/nginx-cve-2026-123007-checker](https://github.com/NafiGit/nginx-cve-2026-123007-checker)	<img alt="forks" src="https://img.shields.io/github/forks/NafiGit/nginx-cve-2026-123007-checker">	<img alt="stars" src="https://img.shields.io/github/stars/NafiGit/nginx-cve-2026-123007-checker">
 
 ---
 ## CVE-2026-12295 ()
