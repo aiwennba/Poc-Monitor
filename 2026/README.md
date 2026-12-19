@@ -4126,6 +4126,7 @@
 ## CVE-2026-66748 ()
 > 
 - [theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field](https://github.com/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field)	<img alt="forks" src="https://img.shields.io/github/forks/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field">	<img alt="stars" src="https://img.shields.io/github/stars/theopaid/CVE-2026-66748-Camaleon-CMS---Authenticated-RCE-via-select_eval-Custom-Field">
+- [arielmazor/CVE-2026-66748](https://github.com/arielmazor/CVE-2026-66748)	<img alt="forks" src="https://img.shields.io/github/forks/arielmazor/CVE-2026-66748">	<img alt="stars" src="https://img.shields.io/github/stars/arielmazor/CVE-2026-66748">
 
 ---
 ## CVE-2026-66746 ()
@@ -12945,6 +12946,7 @@
 - [Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass](https://github.com/Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass)	<img alt="forks" src="https://img.shields.io/github/forks/Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass">	<img alt="stars" src="https://img.shields.io/github/stars/Yoksulcvt/CVE-2026-24061-Telnet-Authentication-Bypass">
 - [hosun-hwang/CVE-2026-24061](https://github.com/hosun-hwang/CVE-2026-24061)	<img alt="forks" src="https://img.shields.io/github/forks/hosun-hwang/CVE-2026-24061">	<img alt="stars" src="https://img.shields.io/github/stars/hosun-hwang/CVE-2026-24061">
 - [hazartaspinar/CVE-2026-24061-scanner](https://github.com/hazartaspinar/CVE-2026-24061-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/hazartaspinar/CVE-2026-24061-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/hazartaspinar/CVE-2026-24061-scanner">
+- [araizcorp/CVE-2026-24061-ROOTLINE](https://github.com/araizcorp/CVE-2026-24061-ROOTLINE)	<img alt="forks" src="https://img.shields.io/github/forks/araizcorp/CVE-2026-24061-ROOTLINE">	<img alt="stars" src="https://img.shields.io/github/stars/araizcorp/CVE-2026-24061-ROOTLINE">
 
 ---
 ## CVE-2026-2406 ()
@@ -15469,6 +15471,7 @@
 - [dexteon/cve-2026-145705-iis2bleed-poc](https://github.com/dexteon/cve-2026-145705-iis2bleed-poc)	<img alt="forks" src="https://img.shields.io/github/forks/dexteon/cve-2026-145705-iis2bleed-poc">	<img alt="stars" src="https://img.shields.io/github/stars/dexteon/cve-2026-145705-iis2bleed-poc">
 - [hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak](https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak)	<img alt="forks" src="https://img.shields.io/github/forks/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak">	<img alt="stars" src="https://img.shields.io/github/stars/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak">
 - [amitkr9119/iis2bleed-cve-2026-145705-analysis](https://github.com/amitkr9119/iis2bleed-cve-2026-145705-analysis)	<img alt="forks" src="https://img.shields.io/github/forks/amitkr9119/iis2bleed-cve-2026-145705-analysis">	<img alt="stars" src="https://img.shields.io/github/stars/amitkr9119/iis2bleed-cve-2026-145705-analysis">
+- [cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit](https://github.com/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit)	<img alt="forks" src="https://img.shields.io/github/forks/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit">	<img alt="stars" src="https://img.shields.io/github/stars/cybernerddd/IIS2Bleed-CVE-2026-145705-PoC-Toolkit">
 
 ---
 ## CVE-2026-1457 ()
@@ -15600,6 +15603,7 @@
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/badrelhouari/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/badrelhouari/cve-2026-143945">
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/dringrayson/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/dringrayson/cve-2026-143945">
 - [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945">
+- [olise-j/CVE-2026-143945-poc](https://github.com/olise-j/CVE-2026-143945-poc)	<img alt="forks" src="https://img.shields.io/github/forks/olise-j/CVE-2026-143945-poc">	<img alt="stars" src="https://img.shields.io/github/stars/olise-j/CVE-2026-143945-poc">
 
 ---
 ## CVE-2026-14382 ()
