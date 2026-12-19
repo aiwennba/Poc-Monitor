@@ -1601,6 +1601,7 @@
 - [SyedaQuratulain098/factura-malware-analysis-lab](https://github.com/SyedaQuratulain098/factura-malware-analysis-lab)	<img alt="forks" src="https://img.shields.io/github/forks/SyedaQuratulain098/factura-malware-analysis-lab">	<img alt="stars" src="https://img.shields.io/github/stars/SyedaQuratulain098/factura-malware-analysis-lab">
 - [Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis](https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis">
 - [googlesky/CVE-2017-11882](https://github.com/googlesky/CVE-2017-11882)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2017-11882">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2017-11882">
+- [crycetmostesia/CVE-2017-11882-py3](https://github.com/crycetmostesia/CVE-2017-11882-py3)	<img alt="forks" src="https://img.shields.io/github/forks/crycetmostesia/CVE-2017-11882-py3">	<img alt="stars" src="https://img.shields.io/github/stars/crycetmostesia/CVE-2017-11882-py3">
 
 ---
 ## CVE-2017-1182 ()
