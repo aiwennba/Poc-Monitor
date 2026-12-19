@@ -155,6 +155,7 @@
 - [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235">
 - [Subtle-profound/CVE-2026-99235](https://github.com/Subtle-profound/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Subtle-profound/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Subtle-profound/CVE-2026-99235">
 - [wmdhs12138/CVE-2026-99235-vivo-5.15.197](https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197)	<img alt="forks" src="https://img.shields.io/github/forks/wmdhs12138/CVE-2026-99235-vivo-5.15.197">	<img alt="stars" src="https://img.shields.io/github/stars/wmdhs12138/CVE-2026-99235-vivo-5.15.197">
+- [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12">
 
 ---
 ## CVE-2026-99233 ()
@@ -15576,6 +15577,7 @@
 > 
 - [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/badrelhouari/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/badrelhouari/cve-2026-143945">
 - [dringrayson/cve-2026-143945](https://github.com/dringrayson/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/dringrayson/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/dringrayson/cve-2026-143945">
+- [scriptssniper/CVE-2026-143945](https://github.com/scriptssniper/CVE-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/scriptssniper/CVE-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/scriptssniper/CVE-2026-143945">
 
 ---
 ## CVE-2026-14382 ()
@@ -15976,6 +15978,7 @@
 - [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)	<img alt="forks" src="https://img.shields.io/github/forks/lazywack/vite-CVE-2026-140097-POC">	<img alt="stars" src="https://img.shields.io/github/stars/lazywack/vite-CVE-2026-140097-POC">
 - [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/achilles-heel">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/achilles-heel">
 - [googlesky/CVE-2026-140097](https://github.com/googlesky/CVE-2026-140097)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-140097">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-140097">
+- [Quaerendir/cve-2026-140097-vite-audit](https://github.com/Quaerendir/cve-2026-140097-vite-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-140097-vite-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-140097-vite-audit">
 
 ---
 ## CVE-2026-139978 ()
