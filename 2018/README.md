@@ -1302,6 +1302,7 @@
 - [ProDefense/CVE-2018-17456](https://github.com/ProDefense/CVE-2018-17456)	<img alt="forks" src="https://img.shields.io/github/forks/ProDefense/CVE-2018-17456">	<img alt="stars" src="https://img.shields.io/github/stars/ProDefense/CVE-2018-17456">
 - [KKkai0315/CVE-2018-17456](https://github.com/KKkai0315/CVE-2018-17456)	<img alt="forks" src="https://img.shields.io/github/forks/KKkai0315/CVE-2018-17456">	<img alt="stars" src="https://img.shields.io/github/stars/KKkai0315/CVE-2018-17456">
 - [KKkai0315/CVE-2018-17456](https://github.com/KKkai0315/CVE-2018-17456)	<img alt="forks" src="https://img.shields.io/github/forks/KKkai0315/CVE-2018-17456">	<img alt="stars" src="https://img.shields.io/github/stars/KKkai0315/CVE-2018-17456">
+- [c2h2/gitlab-cve-2018-17456](https://github.com/c2h2/gitlab-cve-2018-17456)	<img alt="forks" src="https://img.shields.io/github/forks/c2h2/gitlab-cve-2018-17456">	<img alt="stars" src="https://img.shields.io/github/stars/c2h2/gitlab-cve-2018-17456">
 
 ---
 ## CVE-2018-17431 (2019-01-30T15:29:00)
