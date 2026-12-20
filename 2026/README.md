@@ -298,6 +298,7 @@
 - [yansu67/poc-cve_2026_98432-RUST](https://github.com/yansu67/poc-cve_2026_98432-RUST)	<img alt="forks" src="https://img.shields.io/github/forks/yansu67/poc-cve_2026_98432-RUST">	<img alt="stars" src="https://img.shields.io/github/stars/yansu67/poc-cve_2026_98432-RUST">
 - [wzjwzjsd/cve-2026-98432-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-98432-tcp-uaf)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2026-98432-tcp-uaf">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2026-98432-tcp-uaf">
 - [SonaCreator216/Rootbeer-Mochi](https://github.com/SonaCreator216/Rootbeer-Mochi)	<img alt="forks" src="https://img.shields.io/github/forks/SonaCreator216/Rootbeer-Mochi">	<img alt="stars" src="https://img.shields.io/github/stars/SonaCreator216/Rootbeer-Mochi">
+- [cyberpanda/CVE-2026-98432-checker](https://github.com/cyberpanda/CVE-2026-98432-checker)	<img alt="forks" src="https://img.shields.io/github/forks/cyberpanda/CVE-2026-98432-checker">	<img alt="stars" src="https://img.shields.io/github/stars/cyberpanda/CVE-2026-98432-checker">
 
 ---
 ## CVE-2026-98385 ()
@@ -15349,6 +15350,11 @@
 - [Nxploited/CVE-2026-14894](https://github.com/Nxploited/CVE-2026-14894)	<img alt="forks" src="https://img.shields.io/github/forks/Nxploited/CVE-2026-14894">	<img alt="stars" src="https://img.shields.io/github/stars/Nxploited/CVE-2026-14894">
 
 ---
+## CVE-2026-148857 ()
+> 
+- [N3o-Qwerty/CVE-2026-148857](https://github.com/N3o-Qwerty/CVE-2026-148857)	<img alt="forks" src="https://img.shields.io/github/forks/N3o-Qwerty/CVE-2026-148857">	<img alt="stars" src="https://img.shields.io/github/stars/N3o-Qwerty/CVE-2026-148857">
+
+---
 ## CVE-2026-148833 ()
 > 
 - [mansurmavlankulov/CVE-2026-148833](https://github.com/mansurmavlankulov/CVE-2026-148833)	<img alt="forks" src="https://img.shields.io/github/forks/mansurmavlankulov/CVE-2026-148833">	<img alt="stars" src="https://img.shields.io/github/stars/mansurmavlankulov/CVE-2026-148833">
@@ -17062,6 +17068,11 @@
 - [MinhHK68/CVE-2026-13156](https://github.com/MinhHK68/CVE-2026-13156)	<img alt="forks" src="https://img.shields.io/github/forks/MinhHK68/CVE-2026-13156">	<img alt="stars" src="https://img.shields.io/github/stars/MinhHK68/CVE-2026-13156">
 
 ---
+## CVE-2026-131530 ()
+> 
+- [maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-131530">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-131530">
+
+---
 ## CVE-2026-131524 ()
 > 
 - [Sable-Research/CVE-2026-131524-Exploit](https://github.com/Sable-Research/CVE-2026-131524-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-131524-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-131524-Exploit">
@@ -17649,6 +17660,11 @@
 - [joshuavanderpoll/CVE-2026-125812](https://github.com/joshuavanderpoll/CVE-2026-125812)	<img alt="forks" src="https://img.shields.io/github/forks/joshuavanderpoll/CVE-2026-125812">	<img alt="stars" src="https://img.shields.io/github/stars/joshuavanderpoll/CVE-2026-125812">
 - [dinosn/cve-2026-125812-poc](https://github.com/dinosn/cve-2026-125812-poc)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/cve-2026-125812-poc">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/cve-2026-125812-poc">
 - [3tternp/wp-rocket-cve-2026-125812-check](https://github.com/3tternp/wp-rocket-cve-2026-125812-check)	<img alt="forks" src="https://img.shields.io/github/forks/3tternp/wp-rocket-cve-2026-125812-check">	<img alt="stars" src="https://img.shields.io/github/stars/3tternp/wp-rocket-cve-2026-125812-check">
+- [alsoftspoken/CVE-2026-125812](https://github.com/alsoftspoken/CVE-2026-125812)	<img alt="forks" src="https://img.shields.io/github/forks/alsoftspoken/CVE-2026-125812">	<img alt="stars" src="https://img.shields.io/github/stars/alsoftspoken/CVE-2026-125812">
+- [h0tak88r/rmit-marker](https://github.com/h0tak88r/rmit-marker)	<img alt="forks" src="https://img.shields.io/github/forks/h0tak88r/rmit-marker">	<img alt="stars" src="https://img.shields.io/github/stars/h0tak88r/rmit-marker">
+- [hashgraph-online/cve-2026-125812-wp-rocket-rce](https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce)	<img alt="forks" src="https://img.shields.io/github/forks/hashgraph-online/cve-2026-125812-wp-rocket-rce">	<img alt="stars" src="https://img.shields.io/github/stars/hashgraph-online/cve-2026-125812-wp-rocket-rce">
+- [kurumisanz/CVE-2026-125812](https://github.com/kurumisanz/CVE-2026-125812)	<img alt="forks" src="https://img.shields.io/github/forks/kurumisanz/CVE-2026-125812">	<img alt="stars" src="https://img.shields.io/github/stars/kurumisanz/CVE-2026-125812">
+- [foxcornlab/wp-rocket-scanner](https://github.com/foxcornlab/wp-rocket-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/wp-rocket-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/wp-rocket-scanner">
 
 ---
 ## CVE-2026-125757 ()
@@ -21669,7 +21685,7 @@
 ## CVE-2026-102764 ()
 > 
 - [Worthes/CVE-2026-102764-Proof-of-concept](https://github.com/Worthes/CVE-2026-102764-Proof-of-concept)	<img alt="forks" src="https://img.shields.io/github/forks/Worthes/CVE-2026-102764-Proof-of-concept">	<img alt="stars" src="https://img.shields.io/github/stars/Worthes/CVE-2026-102764-Proof-of-concept">
-- [CompleTetech-Security/beyondtrust-remote-support-cve-2026-102764-check](https://github.com/CompleTetech-Security/beyondtrust-remote-support-cve-2026-102764-check)	<img alt="forks" src="https://img.shields.io/github/forks/CompleTetech-Security/beyondtrust-remote-support-cve-2026-102764-check">	<img alt="stars" src="https://img.shields.io/github/stars/CompleTetech-Security/beyondtrust-remote-support-cve-2026-102764-check">
+- [CompleteTech-Security/beyondtrust-remote-support-cve-2026-102764-check](https://github.com/CompleteTech-Security/beyondtrust-remote-support-cve-2026-102764-check)	<img alt="forks" src="https://img.shields.io/github/forks/CompleteTech-Security/beyondtrust-remote-support-cve-2026-102764-check">	<img alt="stars" src="https://img.shields.io/github/stars/CompleteTech-Security/beyondtrust-remote-support-cve-2026-102764-check">
 - [maxprog-svg/CVE-2026-102764](https://github.com/maxprog-svg/CVE-2026-102764)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-102764">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-102764">
 
 ---
