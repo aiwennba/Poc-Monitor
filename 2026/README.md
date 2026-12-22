@@ -5861,6 +5861,7 @@
 - [l0ggg/CVE-2026-55040](https://github.com/l0ggg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/l0ggg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/l0ggg/CVE-2026-55040">
 - [maxprog-svg/CVE-2026-55040](https://github.com/maxprog-svg/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-55040">
 - [Jonathan1010/CVE-2026-55040](https://github.com/Jonathan1010/CVE-2026-55040)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-55040">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-55040">
+- [virologi-info/mssharepoint-scanner](https://github.com/virologi-info/mssharepoint-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/virologi-info/mssharepoint-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/virologi-info/mssharepoint-scanner">
 
 ---
 ## CVE-2026-54998 ()
@@ -8905,7 +8906,7 @@
 ---
 ## CVE-2026-41091 ()
 > 
-- [0xBlackash/CVE-2026-41091](https://github.com/0xBlackash/CVE-2026-41091)	<img alt="forks" src="https://img.shields.io/github/forks/0xBlackash/CVE-2026-41091">	<img alt="stars" src="https://img.shields.io/github/stars/0xBlackash/CVE-2026-41091">
+- [ashrafzaryouh/CVE-2026-41091](https://github.com/ashrafzaryouh/CVE-2026-41091)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-41091">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-41091">
 - [tc4dy/CVE-2026-41091-PoC-Exploit](https://github.com/tc4dy/CVE-2026-41091-PoC-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/tc4dy/CVE-2026-41091-PoC-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/tc4dy/CVE-2026-41091-PoC-Exploit">
 - [ridhinva/defender-privilege-escalation-scanner](https://github.com/ridhinva/defender-privilege-escalation-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/ridhinva/defender-privilege-escalation-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/ridhinva/defender-privilege-escalation-scanner">
 - [s4m98/RedSun-](https://github.com/s4m98/RedSun-)	<img alt="forks" src="https://img.shields.io/github/forks/s4m98/RedSun-">	<img alt="stars" src="https://img.shields.io/github/stars/s4m98/RedSun-">
@@ -16299,6 +16300,11 @@
 - [googlesky/CVE-2026-138092](https://github.com/googlesky/CVE-2026-138092)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-138092">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-138092">
 
 ---
+## CVE-2026-138046 ()
+> 
+- [Xeyalm/CVE-2026-138046](https://github.com/Xeyalm/CVE-2026-138046)	<img alt="forks" src="https://img.shields.io/github/forks/Xeyalm/CVE-2026-138046">	<img alt="stars" src="https://img.shields.io/github/stars/Xeyalm/CVE-2026-138046">
+
+---
 ## CVE-2026-137974 ()
 > 
 - [D7EAD/CVE-2026-137974](https://github.com/D7EAD/CVE-2026-137974)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-137974">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-137974">
@@ -17184,6 +17190,7 @@
 ## CVE-2026-131530 ()
 > 
 - [maxprog-svg/CVE-2026-131530](https://github.com/maxprog-svg/CVE-2026-131530)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/CVE-2026-131530">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/CVE-2026-131530">
+- [slabbdev/cisco-esa-cve-2026-131530](https://github.com/slabbdev/cisco-esa-cve-2026-131530)	<img alt="forks" src="https://img.shields.io/github/forks/slabbdev/cisco-esa-cve-2026-131530">	<img alt="stars" src="https://img.shields.io/github/stars/slabbdev/cisco-esa-cve-2026-131530">
 
 ---
 ## CVE-2026-131524 ()
@@ -19381,6 +19388,11 @@
 ## CVE-2026-11405 ()
 > 
 - [HORKimhab/CVE-2026-11405](https://github.com/HORKimhab/CVE-2026-11405)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-11405">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-11405">
+
+---
+## CVE-2026-114015 ()
+> 
+- [acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)	<img alt="forks" src="https://img.shields.io/github/forks/acheong08/CVE-2026-114015">	<img alt="stars" src="https://img.shields.io/github/stars/acheong08/CVE-2026-114015">
 
 ---
 ## CVE-2026-113929 ()
