@@ -8810,6 +8810,7 @@
 - [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)	<img alt="forks" src="https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary">	<img alt="stars" src="https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary">
 - [Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC">
 - [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2025-29927-nextjs-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2025-29927-nextjs-check">
+- [0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2025-29927">
 
 ---
 ## CVE-2025-29891 ()

@@ -3941,6 +3941,7 @@ This issue affects YARPP: from n/a through 5.30.10.
 - [remiBoudreau/CVE-2024-4367](https://github.com/remiBoudreau/CVE-2024-4367)	<img alt="forks" src="https://img.shields.io/github/forks/remiBoudreau/CVE-2024-4367">	<img alt="stars" src="https://img.shields.io/github/stars/remiBoudreau/CVE-2024-4367">
 - [SeVen-777777/cve-2024-4367-poc](https://github.com/SeVen-777777/cve-2024-4367-poc)	<img alt="forks" src="https://img.shields.io/github/forks/SeVen-777777/cve-2024-4367-poc">	<img alt="stars" src="https://img.shields.io/github/stars/SeVen-777777/cve-2024-4367-poc">
 - [h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc)	<img alt="forks" src="https://img.shields.io/github/forks/h0nayuzu/pdfjs-cve-2024-4367-poc">	<img alt="stars" src="https://img.shields.io/github/stars/h0nayuzu/pdfjs-cve-2024-4367-poc">
+- [testalways/CVE-2024-4367-POC](https://github.com/testalways/CVE-2024-4367-POC)	<img alt="forks" src="https://img.shields.io/github/forks/testalways/CVE-2024-4367-POC">	<img alt="stars" src="https://img.shields.io/github/stars/testalways/CVE-2024-4367-POC">
 
 ---
 ## CVE-2024-43639 ()
@@ -4950,6 +4951,8 @@ Substitutions in server context that use a backreferences or variables as the f
 ## CVE-2024-38474 ()
 > 
 - [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474">
+- [0x45dd/CVE-2024-38474](https://github.com/0x45dd/CVE-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2024-38474">
+- [mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing)	<img alt="forks" src="https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing">	<img alt="stars" src="https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing">
 
 ---
 ## CVE-2024-38473 (2024-07-01T19:15:00)
