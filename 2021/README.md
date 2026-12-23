@@ -1281,6 +1281,7 @@
 - [for-toolathlon/log4shell-audit2](https://github.com/for-toolathlon/log4shell-audit2)	<img alt="forks" src="https://img.shields.io/github/forks/for-toolathlon/log4shell-audit2">	<img alt="stars" src="https://img.shields.io/github/stars/for-toolathlon/log4shell-audit2">
 - [for-toolathlon/log4shell-audit](https://github.com/for-toolathlon/log4shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/for-toolathlon/log4shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/for-toolathlon/log4shell-audit">
 - [minBuild/unhacked](https://github.com/minBuild/unhacked)	<img alt="forks" src="https://img.shields.io/github/forks/minBuild/unhacked">	<img alt="stars" src="https://img.shields.io/github/stars/minBuild/unhacked">
+- [CrackerCat/CVE-2021-44228-Log4j-Payloads](https://github.com/CrackerCat/CVE-2021-44228-Log4j-Payloads)	<img alt="forks" src="https://img.shields.io/github/forks/CrackerCat/CVE-2021-44228-Log4j-Payloads">	<img alt="stars" src="https://img.shields.io/github/stars/CrackerCat/CVE-2021-44228-Log4j-Payloads">
 
 ---
 ## CVE-2021-44186 (2021-12-07T14:15:00)
@@ -2801,7 +2802,7 @@
 - [foreverlanterns/secure-demo-api](https://github.com/foreverlanterns/secure-demo-api)	<img alt="forks" src="https://img.shields.io/github/forks/foreverlanterns/secure-demo-api">	<img alt="stars" src="https://img.shields.io/github/stars/foreverlanterns/secure-demo-api">
 - [twq0316/work1-secure-rest-api](https://github.com/twq0316/work1-secure-rest-api)	<img alt="forks" src="https://img.shields.io/github/forks/twq0316/work1-secure-rest-api">	<img alt="stars" src="https://img.shields.io/github/stars/twq0316/work1-secure-rest-api">
 - [itsDav804/CVE-2021-41773](https://github.com/itsDav804/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/itsDav804/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/itsDav804/CVE-2021-41773">
-- [xlondra/CVE-2021-41773](https://github.com/xlondra/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/xlondra/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/xlondra/CVE-2021-41773">
+- [Th3D4rkst4r/CVE-2021-41773](https://github.com/Th3D4rkst4r/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Th3D4rkst4r/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Th3D4rkst4r/CVE-2021-41773">
 - [Axe1592-code/CVE-2021-41773](https://github.com/Axe1592-code/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Axe1592-code/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Axe1592-code/CVE-2021-41773">
 - [YunesMa/CVE-2021-41773](https://github.com/YunesMa/CVE-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/YunesMa/CVE-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/YunesMa/CVE-2021-41773">
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab">
@@ -2810,6 +2811,9 @@
 - [timerlut/-11](https://github.com/timerlut/-11)	<img alt="forks" src="https://img.shields.io/github/forks/timerlut/-11">	<img alt="stars" src="https://img.shields.io/github/stars/timerlut/-11">
 - [TheoCerveraLede/auditoria-ciberseguridad-ypf](https://github.com/TheoCerveraLede/auditoria-ciberseguridad-ypf)	<img alt="forks" src="https://img.shields.io/github/forks/TheoCerveraLede/auditoria-ciberseguridad-ypf">	<img alt="stars" src="https://img.shields.io/github/stars/TheoCerveraLede/auditoria-ciberseguridad-ypf">
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab">
+- [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773">
+- [ilostmypassword/Melissae-Honeypot-Framework](https://github.com/ilostmypassword/Melissae-Honeypot-Framework)	<img alt="forks" src="https://img.shields.io/github/forks/ilostmypassword/Melissae-Honeypot-Framework">	<img alt="stars" src="https://img.shields.io/github/stars/ilostmypassword/Melissae-Honeypot-Framework">
+- [mkyUt321/cve-2021-41773-docker-demo](https://github.com/mkyUt321/cve-2021-41773-docker-demo)	<img alt="forks" src="https://img.shields.io/github/forks/mkyUt321/cve-2021-41773-docker-demo">	<img alt="stars" src="https://img.shields.io/github/stars/mkyUt321/cve-2021-41773-docker-demo">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)
