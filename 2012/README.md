@@ -149,6 +149,7 @@
 - [tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823](https://github.com/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823)	<img alt="forks" src="https://img.shields.io/github/forks/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823">	<img alt="stars" src="https://img.shields.io/github/stars/tanasescualexandrugabriel/Vulnerability-Assessment-and-OSINT-CVE-2012-1823">
 - [mehedi-hasan-sami98/DVWA-ZAP-PENTEST](https://github.com/mehedi-hasan-sami98/DVWA-ZAP-PENTEST)	<img alt="forks" src="https://img.shields.io/github/forks/mehedi-hasan-sami98/DVWA-ZAP-PENTEST">	<img alt="stars" src="https://img.shields.io/github/stars/mehedi-hasan-sami98/DVWA-ZAP-PENTEST">
 - [CyberCTF/vulhub-php-cve-2012-1823](https://github.com/CyberCTF/vulhub-php-cve-2012-1823)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-php-cve-2012-1823">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-php-cve-2012-1823">
+- [Benz0o0/cve-2012-1823-php-cgi-lab](https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Benz0o0/cve-2012-1823-php-cgi-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Benz0o0/cve-2012-1823-php-cgi-lab">
 
 ---
 ## CVE-2012-1803 ()
