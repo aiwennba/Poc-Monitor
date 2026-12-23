@@ -2986,6 +2986,11 @@
 - [googlesky/CVE-2026-77230](https://github.com/googlesky/CVE-2026-77230)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-77230">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-77230">
 
 ---
+## CVE-2026-77229 ()
+> 
+- [googlesky/CVE-2026-77229](https://github.com/googlesky/CVE-2026-77229)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-77229">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-77229">
+
+---
 ## CVE-2026-77179 ()
 > 
 - [HORKimhab/CVE-2026-77179](https://github.com/HORKimhab/CVE-2026-77179)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-77179">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-77179">
@@ -15036,6 +15041,11 @@
 - [HORKimhab/CVE-2026-15826-CVE-2026-15748](https://github.com/HORKimhab/CVE-2026-15826-CVE-2026-15748)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-15826-CVE-2026-15748">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-15826-CVE-2026-15748">
 
 ---
+## CVE-2026-158251 ()
+> 
+- [googlesky/CVE-2026-158251](https://github.com/googlesky/CVE-2026-158251)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-158251">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-158251">
+
+---
 ## CVE-2026-1581 ()
 > 
 - [rootdirective-sec/CVE-2026-1581-Analysis-Lab](https://github.com/rootdirective-sec/CVE-2026-1581-Analysis-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/rootdirective-sec/CVE-2026-1581-Analysis-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/rootdirective-sec/CVE-2026-1581-Analysis-Lab">
@@ -15079,6 +15089,11 @@
 ## CVE-2026-156840 ()
 > 
 - [CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept](https://github.com/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept)	<img alt="forks" src="https://img.shields.io/github/forks/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept">	<img alt="stars" src="https://img.shields.io/github/stars/CXu0630/CVE-2026-156840_key-path_RCE_Proof-of-Concept">
+
+---
+## CVE-2026-156799 ()
+> 
+- [t3rm1nal666/CVE-2026-156799](https://github.com/t3rm1nal666/CVE-2026-156799)	<img alt="forks" src="https://img.shields.io/github/forks/t3rm1nal666/CVE-2026-156799">	<img alt="stars" src="https://img.shields.io/github/stars/t3rm1nal666/CVE-2026-156799">
 
 ---
 ## CVE-2026-156781 ()
@@ -15696,6 +15711,7 @@
 - [centillex-labs/iis-shield](https://github.com/centillex-labs/iis-shield)	<img alt="forks" src="https://img.shields.io/github/forks/centillex-labs/iis-shield">	<img alt="stars" src="https://img.shields.io/github/stars/centillex-labs/iis-shield">
 - [thiagosmith/CVE-2026-145705](https://github.com/thiagosmith/CVE-2026-145705)	<img alt="forks" src="https://img.shields.io/github/forks/thiagosmith/CVE-2026-145705">	<img alt="stars" src="https://img.shields.io/github/stars/thiagosmith/CVE-2026-145705">
 - [godylockz/CVE-2026-145705](https://github.com/godylockz/CVE-2026-145705)	<img alt="forks" src="https://img.shields.io/github/forks/godylockz/CVE-2026-145705">	<img alt="stars" src="https://img.shields.io/github/stars/godylockz/CVE-2026-145705">
+- [wongalus7/IIS-Exploit-Pack](https://github.com/wongalus7/IIS-Exploit-Pack)	<img alt="forks" src="https://img.shields.io/github/forks/wongalus7/IIS-Exploit-Pack">	<img alt="stars" src="https://img.shields.io/github/stars/wongalus7/IIS-Exploit-Pack">
 
 ---
 ## CVE-2026-1457 ()
@@ -15905,6 +15921,9 @@
 - [Ki123e/143204](https://github.com/Ki123e/143204)	<img alt="forks" src="https://img.shields.io/github/forks/Ki123e/143204">	<img alt="stars" src="https://img.shields.io/github/stars/Ki123e/143204">
 - [caodaxian007/uar-419](https://github.com/caodaxian007/uar-419)	<img alt="forks" src="https://img.shields.io/github/forks/caodaxian007/uar-419">	<img alt="stars" src="https://img.shields.io/github/stars/caodaxian007/uar-419">
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)	<img alt="forks" src="https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe">	<img alt="stars" src="https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe">
+- [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh)	<img alt="forks" src="https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh">	<img alt="stars" src="https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh">
+- [zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged](https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged)	<img alt="forks" src="https://img.shields.io/github/forks/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged">	<img alt="stars" src="https://img.shields.io/github/stars/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged">
+- [lzg134679/IQOO11Pro-root-unlock_bl](https://github.com/lzg134679/IQOO11Pro-root-unlock_bl)	<img alt="forks" src="https://img.shields.io/github/forks/lzg134679/IQOO11Pro-root-unlock_bl">	<img alt="stars" src="https://img.shields.io/github/stars/lzg134679/IQOO11Pro-root-unlock_bl">
 
 ---
 ## CVE-2026-143152 ()
