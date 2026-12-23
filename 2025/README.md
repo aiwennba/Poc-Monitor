@@ -6019,6 +6019,11 @@
 - [SystemVll/CVE-2025-48827](https://github.com/SystemVll/CVE-2025-48827)	<img alt="forks" src="https://img.shields.io/github/forks/SystemVll/CVE-2025-48827">	<img alt="stars" src="https://img.shields.io/github/stars/SystemVll/CVE-2025-48827">
 
 ---
+## CVE-2025-48815 ()
+> 
+- [SpiralBL0CK/CVE-2025-48815](https://github.com/SpiralBL0CK/CVE-2025-48815)	<img alt="forks" src="https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-48815">	<img alt="stars" src="https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-48815">
+
+---
 ## CVE-2025-48799 ()
 > 
 - [Wh04m1001/CVE-2025-48799](https://github.com/Wh04m1001/CVE-2025-48799)	<img alt="forks" src="https://img.shields.io/github/forks/Wh04m1001/CVE-2025-48799">	<img alt="stars" src="https://img.shields.io/github/stars/Wh04m1001/CVE-2025-48799">
