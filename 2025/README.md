@@ -6543,6 +6543,11 @@
 - [soliantconsulting/CVE-2025-46295-fix-fms](https://github.com/soliantconsulting/CVE-2025-46295-fix-fms)	<img alt="forks" src="https://img.shields.io/github/forks/soliantconsulting/CVE-2025-46295-fix-fms">	<img alt="stars" src="https://img.shields.io/github/stars/soliantconsulting/CVE-2025-46295-fix-fms">
 
 ---
+## CVE-2025-46279 ()
+> 
+- [SpiralBL0CK/CVE-2025-46279](https://github.com/SpiralBL0CK/CVE-2025-46279)	<img alt="forks" src="https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-46279">	<img alt="stars" src="https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-46279">
+
+---
 ## CVE-2025-46271 ()
 > 
 - [1Altruist/CVE-2025-46271-Reverse-Shell-PoC](https://github.com/1Altruist/CVE-2025-46271-Reverse-Shell-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/1Altruist/CVE-2025-46271-Reverse-Shell-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/1Altruist/CVE-2025-46271-Reverse-Shell-PoC">
@@ -9266,6 +9271,11 @@
 - [absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit](https://github.com/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/absholi7ly/CVE-2025-27210_NodeJS_Path_Traversal_Exploit">
 - [B1ack4sh/Blackash-CVE-2025-27210](https://github.com/B1ack4sh/Blackash-CVE-2025-27210)	<img alt="forks" src="https://img.shields.io/github/forks/B1ack4sh/Blackash-CVE-2025-27210">	<img alt="stars" src="https://img.shields.io/github/stars/B1ack4sh/Blackash-CVE-2025-27210">
 - [mindeddu/Vulnerable-CVE-2025-27210](https://github.com/mindeddu/Vulnerable-CVE-2025-27210)	<img alt="forks" src="https://img.shields.io/github/forks/mindeddu/Vulnerable-CVE-2025-27210">	<img alt="stars" src="https://img.shields.io/github/stars/mindeddu/Vulnerable-CVE-2025-27210">
+
+---
+## CVE-2025-27209 ()
+> 
+- [SpiralBL0CK/CVE-2025-27209](https://github.com/SpiralBL0CK/CVE-2025-27209)	<img alt="forks" src="https://img.shields.io/github/forks/SpiralBL0CK/CVE-2025-27209">	<img alt="stars" src="https://img.shields.io/github/stars/SpiralBL0CK/CVE-2025-27209">
 
 ---
 ## CVE-2025-27152 ()
