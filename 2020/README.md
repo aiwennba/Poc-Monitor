@@ -3115,6 +3115,7 @@
 - [KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon](https://github.com/KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon)	<img alt="forks" src="https://img.shields.io/github/forks/KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon">	<img alt="stars" src="https://img.shields.io/github/stars/KienHoSD/wp-file-manager-exploit-CVE-2020-25213-with-Zerologon">
 - [Maalfer/CVE-2020-25213-exploit](https://github.com/Maalfer/CVE-2020-25213-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/Maalfer/CVE-2020-25213-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/Maalfer/CVE-2020-25213-exploit">
 - [yaikgz18/wp-file-manager-cve-2020-25213](https://github.com/yaikgz18/wp-file-manager-cve-2020-25213)	<img alt="forks" src="https://img.shields.io/github/forks/yaikgz18/wp-file-manager-cve-2020-25213">	<img alt="stars" src="https://img.shields.io/github/stars/yaikgz18/wp-file-manager-cve-2020-25213">
+- [zen-studi/CVE-2020-25213-PoC](https://github.com/zen-studi/CVE-2020-25213-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/zen-studi/CVE-2020-25213-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/zen-studi/CVE-2020-25213-PoC">
 
 ---
 ## CVE-2020-25206 (2021-07-20T19:15:00)
