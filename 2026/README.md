@@ -15110,6 +15110,11 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160087 ()
+> 
+- [googlesky/CVE-2026-160087](https://github.com/googlesky/CVE-2026-160087)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160087">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160087">
+
+---
 ## CVE-2026-15989 ()
 > 
 - [fl0ydsec/CVE-2026-15989](https://github.com/fl0ydsec/CVE-2026-15989)	<img alt="forks" src="https://img.shields.io/github/forks/fl0ydsec/CVE-2026-15989">	<img alt="stars" src="https://img.shields.io/github/stars/fl0ydsec/CVE-2026-15989">
@@ -15795,6 +15800,11 @@
 ## CVE-2026-146388 ()
 > 
 - [Quaerendir/cve-2026-146388-146391-tuntap-audit](https://github.com/Quaerendir/cve-2026-146388-146391-tuntap-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-146388-146391-tuntap-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-146388-146391-tuntap-audit">
+
+---
+## CVE-2026-146294 ()
+> 
+- [tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF](https://github.com/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF)	<img alt="forks" src="https://img.shields.io/github/forks/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF">	<img alt="stars" src="https://img.shields.io/github/stars/tsalulsatou/CVE-2026-146294-PoC-perf-remove-on-exec-UAF">
 
 ---
 ## CVE-2026-14628 ()
@@ -19135,6 +19145,8 @@
 ## CVE-2026-118028 ()
 > 
 - [LLCForge/CVE-2026-118028](https://github.com/LLCForge/CVE-2026-118028)	<img alt="forks" src="https://img.shields.io/github/forks/LLCForge/CVE-2026-118028">	<img alt="stars" src="https://img.shields.io/github/stars/LLCForge/CVE-2026-118028">
+- [Dannners/CVE-2026-118028_POC](https://github.com/Dannners/CVE-2026-118028_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-118028_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-118028_POC">
+- [cveForge/CVE-2026-118028](https://github.com/cveForge/CVE-2026-118028)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-118028">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-118028">
 
 ---
 ## CVE-2026-11800 ()
@@ -19777,6 +19789,7 @@
 - [stevenyu113228/cve-2026-114015-unifi-mitm](https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm)	<img alt="forks" src="https://img.shields.io/github/forks/stevenyu113228/cve-2026-114015-unifi-mitm">	<img alt="stars" src="https://img.shields.io/github/stars/stevenyu113228/cve-2026-114015-unifi-mitm">
 - [Conan924/BoringLoc](https://github.com/Conan924/BoringLoc)	<img alt="forks" src="https://img.shields.io/github/forks/Conan924/BoringLoc">	<img alt="stars" src="https://img.shields.io/github/stars/Conan924/BoringLoc">
 - [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)	<img alt="forks" src="https://img.shields.io/github/forks/AGame43/luci-app-mitmproxy">	<img alt="stars" src="https://img.shields.io/github/stars/AGame43/luci-app-mitmproxy">
+- [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)	<img alt="forks" src="https://img.shields.io/github/forks/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64">	<img alt="stars" src="https://img.shields.io/github/stars/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64">
 
 ---
 ## CVE-2026-113929 ()
