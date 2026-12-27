@@ -4445,6 +4445,11 @@
 - [CyberCTF/vulhub-weblogic-cve-2020-14882](https://github.com/CyberCTF/vulhub-weblogic-cve-2020-14882)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-weblogic-cve-2020-14882">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-weblogic-cve-2020-14882">
 
 ---
+## CVE-2020-14871 ()
+> 
+- [SeanBurford/cve-2020-14871](https://github.com/SeanBurford/cve-2020-14871)	<img alt="forks" src="https://img.shields.io/github/forks/SeanBurford/cve-2020-14871">	<img alt="stars" src="https://img.shields.io/github/stars/SeanBurford/cve-2020-14871">
+
+---
 ## CVE-2020-1472 (2020-08-17T19:15:00)
 > An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC), aka 'Netlogon Elevation of Privilege Vulnerability'.
 - [lele8/CVE-2020-1472](https://github.com/lele8/CVE-2020-1472)	<img alt="forks" src="https://img.shields.io/github/forks/lele8/CVE-2020-1472">	<img alt="stars" src="https://img.shields.io/github/stars/lele8/CVE-2020-1472">

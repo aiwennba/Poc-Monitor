@@ -4512,7 +4512,7 @@
 - [predyy/totorum](https://github.com/predyy/totorum)	<img alt="forks" src="https://img.shields.io/github/forks/predyy/totorum">	<img alt="stars" src="https://img.shields.io/github/stars/predyy/totorum">
 - [DeDnY/CVE-2025-55182-in-docker](https://github.com/DeDnY/CVE-2025-55182-in-docker)	<img alt="forks" src="https://img.shields.io/github/forks/DeDnY/CVE-2025-55182-in-docker">	<img alt="stars" src="https://img.shields.io/github/stars/DeDnY/CVE-2025-55182-in-docker">
 - [H4R335HR/reactshell](https://github.com/H4R335HR/reactshell)	<img alt="forks" src="https://img.shields.io/github/forks/H4R335HR/reactshell">	<img alt="stars" src="https://img.shields.io/github/stars/H4R335HR/reactshell">
-- [achrafzaryouh/CVE-2025-55182](https://github.com/achrafzaryouh/CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/achrafzaryouh/CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/achrafzaryouh/CVE-2025-55182">
+- [ashrafzaryouh/CVE-2025-55182](https://github.com/ashrafzaryouh/CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2025-55182">
 - [alptexans/RSC-Detect-CVE-2025-55182](https://github.com/alptexans/RSC-Detect-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/alptexans/RSC-Detect-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/alptexans/RSC-Detect-CVE-2025-55182">
 - [revasec/CVE-2025-55182-Interactive-mode](https://github.com/revasec/CVE-2025-55182-Interactive-mode)	<img alt="forks" src="https://img.shields.io/github/forks/revasec/CVE-2025-55182-Interactive-mode">	<img alt="stars" src="https://img.shields.io/github/stars/revasec/CVE-2025-55182-Interactive-mode">
 - [Yusril-git/OWASP-Detection-Lab](https://github.com/Yusril-git/OWASP-Detection-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/Yusril-git/OWASP-Detection-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/Yusril-git/OWASP-Detection-Lab">
@@ -4629,6 +4629,7 @@
 - [simonangel-fong/react2shell-eks](https://github.com/simonangel-fong/react2shell-eks)	<img alt="forks" src="https://img.shields.io/github/forks/simonangel-fong/react2shell-eks">	<img alt="stars" src="https://img.shields.io/github/stars/simonangel-fong/react2shell-eks">
 - [manshoor/php2shell-scanner](https://github.com/manshoor/php2shell-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/manshoor/php2shell-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/manshoor/php2shell-scanner">
 - [bytesAIren/THM_Corp_Website_CTF](https://github.com/bytesAIren/THM_Corp_Website_CTF)	<img alt="forks" src="https://img.shields.io/github/forks/bytesAIren/THM_Corp_Website_CTF">	<img alt="stars" src="https://img.shields.io/github/stars/bytesAIren/THM_Corp_Website_CTF">
+- [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
 
 ---
 ## CVE-2025-55130 ()
