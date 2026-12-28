@@ -15125,6 +15125,11 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160591 ()
+> 
+- [superslop/CVE-2026-160591](https://github.com/superslop/CVE-2026-160591)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160591">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160591">
+
+---
 ## CVE-2026-160584 ()
 > 
 - [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160584">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160584">
@@ -19918,6 +19923,7 @@
 - [AGame43/luci-app-mitmproxy](https://github.com/AGame43/luci-app-mitmproxy)	<img alt="forks" src="https://img.shields.io/github/forks/AGame43/luci-app-mitmproxy">	<img alt="stars" src="https://img.shields.io/github/stars/AGame43/luci-app-mitmproxy">
 - [viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64](https://github.com/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64)	<img alt="forks" src="https://img.shields.io/github/forks/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64">	<img alt="stars" src="https://img.shields.io/github/stars/viniedodo/CVE-2026-114015-openwrt-mitmcap-x86_64">
 - [HuJK/BoringSuccessVPN](https://github.com/HuJK/BoringSuccessVPN)	<img alt="forks" src="https://img.shields.io/github/forks/HuJK/BoringSuccessVPN">	<img alt="stars" src="https://img.shields.io/github/stars/HuJK/BoringSuccessVPN">
+- [asisamko/cve-2026-114015-bruce](https://github.com/asisamko/cve-2026-114015-bruce)	<img alt="forks" src="https://img.shields.io/github/forks/asisamko/cve-2026-114015-bruce">	<img alt="stars" src="https://img.shields.io/github/stars/asisamko/cve-2026-114015-bruce">
 
 ---
 ## CVE-2026-113929 ()
