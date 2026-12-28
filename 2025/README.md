@@ -3304,10 +3304,13 @@
 - [DiegoRivas1/htb-labs-connected](https://github.com/DiegoRivas1/htb-labs-connected)	<img alt="forks" src="https://img.shields.io/github/forks/DiegoRivas1/htb-labs-connected">	<img alt="stars" src="https://img.shields.io/github/stars/DiegoRivas1/htb-labs-connected">
 - [iamrajkumar1995/cve-2025-5781_FreePBX](https://github.com/iamrajkumar1995/cve-2025-5781_FreePBX)	<img alt="forks" src="https://img.shields.io/github/forks/iamrajkumar1995/cve-2025-5781_FreePBX">	<img alt="stars" src="https://img.shields.io/github/stars/iamrajkumar1995/cve-2025-5781_FreePBX">
 - [shivammittal2403/cve-2025-57819-freepbx-range](https://github.com/shivammittal2403/cve-2025-57819-freepbx-range)	<img alt="forks" src="https://img.shields.io/github/forks/shivammittal2403/cve-2025-57819-freepbx-range">	<img alt="stars" src="https://img.shields.io/github/stars/shivammittal2403/cve-2025-57819-freepbx-range">
-- [donggle0802-code/cve-2025-57819](https://github.com/donggle0802-code/cve-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/donggle0802-code/cve-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/donggle0802-code/cve-2025-57819">
+- [donggle0802/cve-2025-57819](https://github.com/donggle0802/cve-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/donggle0802/cve-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/donggle0802/cve-2025-57819">
 - [Wayang1337/CVE-2025-57819](https://github.com/Wayang1337/CVE-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/Wayang1337/CVE-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/Wayang1337/CVE-2025-57819">
 - [foxcornlab/freepbx-rce-detector](https://github.com/foxcornlab/freepbx-rce-detector)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/freepbx-rce-detector">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/freepbx-rce-detector">
 - [kelltich-756/FreePBX-Breaker](https://github.com/kelltich-756/FreePBX-Breaker)	<img alt="forks" src="https://img.shields.io/github/forks/kelltich-756/FreePBX-Breaker">	<img alt="stars" src="https://img.shields.io/github/stars/kelltich-756/FreePBX-Breaker">
+- [batj44/CVE-2025-57819-freepbx-Unauth-RCE](https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/batj44/CVE-2025-57819-freepbx-Unauth-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/batj44/CVE-2025-57819-freepbx-Unauth-RCE">
+- [timgad794/Connected-HTB-Writeup](https://github.com/timgad794/Connected-HTB-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/timgad794/Connected-HTB-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/timgad794/Connected-HTB-Writeup">
+- [SamWang8891/CVE-2025-57819-poc](https://github.com/SamWang8891/CVE-2025-57819-poc)	<img alt="forks" src="https://img.shields.io/github/forks/SamWang8891/CVE-2025-57819-poc">	<img alt="stars" src="https://img.shields.io/github/stars/SamWang8891/CVE-2025-57819-poc">
 
 ---
 ## CVE-2025-5781 ()
@@ -4631,6 +4634,7 @@
 - [manshoor/php2shell-scanner](https://github.com/manshoor/php2shell-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/manshoor/php2shell-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/manshoor/php2shell-scanner">
 - [bytesAIren/THM_Corp_Website_CTF](https://github.com/bytesAIren/THM_Corp_Website_CTF)	<img alt="forks" src="https://img.shields.io/github/forks/bytesAIren/THM_Corp_Website_CTF">	<img alt="stars" src="https://img.shields.io/github/stars/bytesAIren/THM_Corp_Website_CTF">
 - [chadzaid/CVE-2025-55182-PoC](https://github.com/chadzaid/CVE-2025-55182-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/chadzaid/CVE-2025-55182-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/chadzaid/CVE-2025-55182-PoC">
+- [securityhamzariaz/React2Shell-CVE-2025-55182](https://github.com/securityhamzariaz/React2Shell-CVE-2025-55182)	<img alt="forks" src="https://img.shields.io/github/forks/securityhamzariaz/React2Shell-CVE-2025-55182">	<img alt="stars" src="https://img.shields.io/github/stars/securityhamzariaz/React2Shell-CVE-2025-55182">
 
 ---
 ## CVE-2025-55130 ()
@@ -7662,6 +7666,11 @@
 - [danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc](https://github.com/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc)	<img alt="forks" src="https://img.shields.io/github/forks/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc">	<img alt="stars" src="https://img.shields.io/github/stars/danielsummerton12/ssh-buffer-overflow-rce-zero-day-poc">
 - [danielsummerton12/sudo-zero-day-CVE-2025-32463](https://github.com/danielsummerton12/sudo-zero-day-CVE-2025-32463)	<img alt="forks" src="https://img.shields.io/github/forks/danielsummerton12/sudo-zero-day-CVE-2025-32463">	<img alt="stars" src="https://img.shields.io/github/stars/danielsummerton12/sudo-zero-day-CVE-2025-32463">
 - [0xgh057r3c0n/CVE-2025-34077](https://github.com/0xgh057r3c0n/CVE-2025-34077)	<img alt="forks" src="https://img.shields.io/github/forks/0xgh057r3c0n/CVE-2025-34077">	<img alt="stars" src="https://img.shields.io/github/stars/0xgh057r3c0n/CVE-2025-34077">
+
+---
+## CVE-2025-34073 ()
+> 
+- [Anirudh958/CVE-2025-34073](https://github.com/Anirudh958/CVE-2025-34073)	<img alt="forks" src="https://img.shields.io/github/forks/Anirudh958/CVE-2025-34073">	<img alt="stars" src="https://img.shields.io/github/stars/Anirudh958/CVE-2025-34073">
 
 ---
 ## CVE-2025-34071 ()
