@@ -1873,6 +1873,11 @@ use after free.
 - [Swcct553/shv34-root](https://github.com/Swcct553/shv34-root)	<img alt="forks" src="https://img.shields.io/github/forks/Swcct553/shv34-root">	<img alt="stars" src="https://img.shields.io/github/stars/Swcct553/shv34-root">
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2019-2215-sagit-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2019-2215-sagit-temp-root">
 - [KanameRana0222/xperia-xzs-cve-2019-2215-temproot](https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">
+- [KanameRana0222/xperia-xzs-oneclick-temproot-apk](https://github.com/KanameRana0222/xperia-xzs-oneclick-temproot-apk)	<img alt="forks" src="https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-oneclick-temproot-apk">	<img alt="stars" src="https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-oneclick-temproot-apk">
+- [diknom/diknom-l01j-root](https://github.com/diknom/diknom-l01j-root)	<img alt="forks" src="https://img.shields.io/github/forks/diknom/diknom-l01j-root">	<img alt="stars" src="https://img.shields.io/github/stars/diknom/diknom-l01j-root">
+- [marinkovicPavle/w204-ch007-root](https://github.com/marinkovicPavle/w204-ch007-root)	<img alt="forks" src="https://img.shields.io/github/forks/marinkovicPavle/w204-ch007-root">	<img alt="stars" src="https://img.shields.io/github/stars/marinkovicPavle/w204-ch007-root">
+- [cnwc/lg-g6-h870s-temp-root](https://github.com/cnwc/lg-g6-h870s-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/cnwc/lg-g6-h870s-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/cnwc/lg-g6-h870s-temp-root">
+- [lyzyyds66/mi-max2-cve-2019-2215](https://github.com/lyzyyds66/mi-max2-cve-2019-2215)	<img alt="forks" src="https://img.shields.io/github/forks/lyzyyds66/mi-max2-cve-2019-2215">	<img alt="stars" src="https://img.shields.io/github/stars/lyzyyds66/mi-max2-cve-2019-2215">
 
 ---
 ## CVE-2019-2181 ()
