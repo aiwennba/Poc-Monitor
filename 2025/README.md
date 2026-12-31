@@ -4848,6 +4848,7 @@
 - [bjrjk/CVE-2025-5419](https://github.com/bjrjk/CVE-2025-5419)	<img alt="forks" src="https://img.shields.io/github/forks/bjrjk/CVE-2025-5419">	<img alt="stars" src="https://img.shields.io/github/stars/bjrjk/CVE-2025-5419">
 - [Riquelme54322/CVE-2025-5419](https://github.com/Riquelme54322/CVE-2025-5419)	<img alt="forks" src="https://img.shields.io/github/forks/Riquelme54322/CVE-2025-5419">	<img alt="stars" src="https://img.shields.io/github/stars/Riquelme54322/CVE-2025-5419">
 - [Riquelme54322/riquelme54322.github.io](https://github.com/Riquelme54322/riquelme54322.github.io)	<img alt="forks" src="https://img.shields.io/github/forks/Riquelme54322/riquelme54322.github.io">	<img alt="stars" src="https://img.shields.io/github/stars/Riquelme54322/riquelme54322.github.io">
+- [himazawa/CVE-2025-5419](https://github.com/himazawa/CVE-2025-5419)	<img alt="forks" src="https://img.shields.io/github/forks/himazawa/CVE-2025-5419">	<img alt="stars" src="https://img.shields.io/github/stars/himazawa/CVE-2025-5419">
 
 ---
 ## CVE-2025-54136 ()
@@ -5919,6 +5920,7 @@
 - [karimelsheikh1/HTB-Pterodactyl-Writeup](https://github.com/karimelsheikh1/HTB-Pterodactyl-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/karimelsheikh1/HTB-Pterodactyl-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/karimelsheikh1/HTB-Pterodactyl-Writeup">
 - [V0idW1re/HTB-Pterodactyl-Writeup](https://github.com/V0idW1re/HTB-Pterodactyl-Writeup)	<img alt="forks" src="https://img.shields.io/github/forks/V0idW1re/HTB-Pterodactyl-Writeup">	<img alt="stars" src="https://img.shields.io/github/stars/V0idW1re/HTB-Pterodactyl-Writeup">
 - [symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132](https://github.com/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132)	<img alt="forks" src="https://img.shields.io/github/forks/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132">	<img alt="stars" src="https://img.shields.io/github/stars/symphony2colour/HTB-Pterodactyl-RCE-CVE-2025-49132">
+- [rippsec/CVE-2025-49132-PHP-PEAR](https://github.com/rippsec/CVE-2025-49132-PHP-PEAR)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-49132-PHP-PEAR">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-49132-PHP-PEAR">
 
 ---
 ## CVE-2025-49131 ()
@@ -5962,6 +5964,8 @@
 - [mooder1/CVE-2025-49113](https://github.com/mooder1/CVE-2025-49113)	<img alt="forks" src="https://img.shields.io/github/forks/mooder1/CVE-2025-49113">	<img alt="stars" src="https://img.shields.io/github/stars/mooder1/CVE-2025-49113">
 - [rank03031/CVE-2025-49113-CTF](https://github.com/rank03031/CVE-2025-49113-CTF)	<img alt="forks" src="https://img.shields.io/github/forks/rank03031/CVE-2025-49113-CTF">	<img alt="stars" src="https://img.shields.io/github/stars/rank03031/CVE-2025-49113-CTF">
 - [rippsec/CVE-2025-49113-Roundcube-RCE](https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-49113-Roundcube-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-49113-Roundcube-RCE">
+- [rippsec/CVE-2025-49113-Roundcube-RCE](https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-49113-Roundcube-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-49113-Roundcube-RCE">
+- [overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell](https://github.com/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell)	<img alt="forks" src="https://img.shields.io/github/forks/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell">	<img alt="stars" src="https://img.shields.io/github/stars/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell">
 
 ---
 ## CVE-2025-49091 ()
@@ -9194,6 +9198,7 @@
 - [Stp1t/CVE-2025-27591](https://github.com/Stp1t/CVE-2025-27591)	<img alt="forks" src="https://img.shields.io/github/forks/Stp1t/CVE-2025-27591">	<img alt="stars" src="https://img.shields.io/github/stars/Stp1t/CVE-2025-27591">
 - [rippsec/CVE-2025-27591-Meta-below-LPE](https://github.com/rippsec/CVE-2025-27591-Meta-below-LPE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-27591-Meta-below-LPE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-27591-Meta-below-LPE">
 - [MoTechStore/CVE-2025-27591-PoC](https://github.com/MoTechStore/CVE-2025-27591-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/MoTechStore/CVE-2025-27591-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/MoTechStore/CVE-2025-27591-PoC">
+- [rippsec/CVE-2025-27591-Meta-below-LPE](https://github.com/rippsec/CVE-2025-27591-Meta-below-LPE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-27591-Meta-below-LPE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-27591-Meta-below-LPE">
 
 ---
 ## CVE-2025-27590 ()
@@ -9861,6 +9866,7 @@
 - [endusdksla/xwiki-cve-2025-24893](https://github.com/endusdksla/xwiki-cve-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/endusdksla/xwiki-cve-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/endusdksla/xwiki-cve-2025-24893">
 - [MattiaCervelli/CVE-2025-24893_Analysis](https://github.com/MattiaCervelli/CVE-2025-24893_Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/MattiaCervelli/CVE-2025-24893_Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/MattiaCervelli/CVE-2025-24893_Analysis">
 - [Jonathan1010/CVE-2025-24893](https://github.com/Jonathan1010/CVE-2025-24893)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-24893">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-24893">
+- [rippsec/CVE-2025-24893-XWiki-SSTI-RCE](https://github.com/rippsec/CVE-2025-24893-XWiki-SSTI-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/rippsec/CVE-2025-24893-XWiki-SSTI-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/rippsec/CVE-2025-24893-XWiki-SSTI-RCE">
 
 ---
 ## CVE-2025-24813 ()
