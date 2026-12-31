@@ -399,7 +399,7 @@
 - [al123xiaaaa/CVE-2026-98260-GT7Pro-RMX5010](https://github.com/al123xiaaaa/CVE-2026-98260-GT7Pro-RMX5010)	<img alt="forks" src="https://img.shields.io/github/forks/al123xiaaaa/CVE-2026-98260-GT7Pro-RMX5010">	<img alt="stars" src="https://img.shields.io/github/stars/al123xiaaaa/CVE-2026-98260-GT7Pro-RMX5010">
 - [starriv/CVE-2026-98260-Xiaomi-17-Pro-Max](https://github.com/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max)	<img alt="forks" src="https://img.shields.io/github/forks/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max">	<img alt="stars" src="https://img.shields.io/github/stars/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max">
 - [VinSon326/CVE-2026-98260-iQOO12](https://github.com/VinSon326/CVE-2026-98260-iQOO12)	<img alt="forks" src="https://img.shields.io/github/forks/VinSon326/CVE-2026-98260-iQOO12">	<img alt="stars" src="https://img.shields.io/github/stars/VinSon326/CVE-2026-98260-iQOO12">
-- [kzktor/ic-timer-lpe](https://github.com/kzktor/ic-timer-lpe)	<img alt="forks" src="https://img.shields.io/github/forks/kzktor/ic-timer-lpe">	<img alt="stars" src="https://img.shields.io/github/stars/kzktor/ic-timer-lpe">
+- [chiribana/ic-timer-lpe](https://github.com/chiribana/ic-timer-lpe)	<img alt="forks" src="https://img.shields.io/github/forks/chiribana/ic-timer-lpe">	<img alt="stars" src="https://img.shields.io/github/stars/chiribana/ic-timer-lpe">
 - [Yukaneko520/RootMyZ9Turbo](https://github.com/Yukaneko520/RootMyZ9Turbo)	<img alt="forks" src="https://img.shields.io/github/forks/Yukaneko520/RootMyZ9Turbo">	<img alt="stars" src="https://img.shields.io/github/stars/Yukaneko520/RootMyZ9Turbo">
 - [whooslizi/infinitycore-x200pro](https://github.com/whooslizi/infinitycore-x200pro)	<img alt="forks" src="https://img.shields.io/github/forks/whooslizi/infinitycore-x200pro">	<img alt="stars" src="https://img.shields.io/github/stars/whooslizi/infinitycore-x200pro">
 - [Dream-Rainy/CVE-2026-98260](https://github.com/Dream-Rainy/CVE-2026-98260)	<img alt="forks" src="https://img.shields.io/github/forks/Dream-Rainy/CVE-2026-98260">	<img alt="stars" src="https://img.shields.io/github/stars/Dream-Rainy/CVE-2026-98260">
@@ -476,6 +476,7 @@
 - [OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260](https://github.com/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260)	<img alt="forks" src="https://img.shields.io/github/forks/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260">	<img alt="stars" src="https://img.shields.io/github/stars/OswaldBrown/Root-OnePlusAce5Racing-Edition-Using-CVE-2026-98260">
 - [alex193a/Root-My-Pixel](https://github.com/alex193a/Root-My-Pixel)	<img alt="forks" src="https://img.shields.io/github/forks/alex193a/Root-My-Pixel">	<img alt="stars" src="https://img.shields.io/github/stars/alex193a/Root-My-Pixel">
 - [GetLogBy/HNMTN-Q-Jailbreak](https://github.com/GetLogBy/HNMTN-Q-Jailbreak)	<img alt="forks" src="https://img.shields.io/github/forks/GetLogBy/HNMTN-Q-Jailbreak">	<img alt="stars" src="https://img.shields.io/github/stars/GetLogBy/HNMTN-Q-Jailbreak">
+- [JJJJCG/sm-f7410-temp-root](https://github.com/JJJJCG/sm-f7410-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/JJJJCG/sm-f7410-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/JJJJCG/sm-f7410-temp-root">
 
 ---
 ## CVE-2026-98258 ()
@@ -6874,6 +6875,11 @@
 - [krevetkqqq/CVE-2026-49468](https://github.com/krevetkqqq/CVE-2026-49468)	<img alt="forks" src="https://img.shields.io/github/forks/krevetkqqq/CVE-2026-49468">	<img alt="stars" src="https://img.shields.io/github/stars/krevetkqqq/CVE-2026-49468">
 
 ---
+## CVE-2026-49451 ()
+> 
+- [BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research](https://github.com/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research)	<img alt="forks" src="https://img.shields.io/github/forks/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research">	<img alt="stars" src="https://img.shields.io/github/stars/BrunoCoelho-dev/CVE-2026-49451-Microsoft-OpenAPI-Research">
+
+---
 ## CVE-2026-49413 ()
 > 
 - [ii4gsp/CVE-2026-49413](https://github.com/ii4gsp/CVE-2026-49413)	<img alt="forks" src="https://img.shields.io/github/forks/ii4gsp/CVE-2026-49413">	<img alt="stars" src="https://img.shields.io/github/stars/ii4gsp/CVE-2026-49413">
@@ -8453,6 +8459,12 @@
 - [llllllllqpwo/quest2-v66-ghostlock](https://github.com/llllllllqpwo/quest2-v66-ghostlock)	<img alt="forks" src="https://img.shields.io/github/forks/llllllllqpwo/quest2-v66-ghostlock">	<img alt="stars" src="https://img.shields.io/github/stars/llllllllqpwo/quest2-v66-ghostlock">
 - [donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9](https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9)	<img alt="forks" src="https://img.shields.io/github/forks/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9">	<img alt="stars" src="https://img.shields.io/github/stars/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9">
 - [GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock](https://github.com/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock)	<img alt="forks" src="https://img.shields.io/github/forks/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock">	<img alt="stars" src="https://img.shields.io/github/stars/GnuTLam/samsung-galaxy-s25fe-root-CVE-2026-43499-ghostlock">
+- [Sasni/s25-ayb4-temproot](https://github.com/Sasni/s25-ayb4-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/Sasni/s25-ayb4-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/Sasni/s25-ayb4-temproot">
+- [PRTS168/nubia-Z40Pro-temproot](https://github.com/PRTS168/nubia-Z40Pro-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/PRTS168/nubia-Z40Pro-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/PRTS168/nubia-Z40Pro-temproot">
+- [CNHanhan/ghostlock54-OPPO-K11-5G](https://github.com/CNHanhan/ghostlock54-OPPO-K11-5G)	<img alt="forks" src="https://img.shields.io/github/forks/CNHanhan/ghostlock54-OPPO-K11-5G">	<img alt="stars" src="https://img.shields.io/github/stars/CNHanhan/ghostlock54-OPPO-K11-5G">
+- [Karitsu2281/honor400-dny-nx9-temp-root](https://github.com/Karitsu2281/honor400-dny-nx9-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/Karitsu2281/honor400-dny-nx9-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/Karitsu2281/honor400-dny-nx9-temp-root">
+- [Siu-Leung/vivo-x200-ultra-ksu-research](https://github.com/Siu-Leung/vivo-x200-ultra-ksu-research)	<img alt="forks" src="https://img.shields.io/github/forks/Siu-Leung/vivo-x200-ultra-ksu-research">	<img alt="stars" src="https://img.shields.io/github/stars/Siu-Leung/vivo-x200-ultra-ksu-research">
+- [cmgwj/TAS305-GhostLock-TempRoot](https://github.com/cmgwj/TAS305-GhostLock-TempRoot)	<img alt="forks" src="https://img.shields.io/github/forks/cmgwj/TAS305-GhostLock-TempRoot">	<img alt="stars" src="https://img.shields.io/github/stars/cmgwj/TAS305-GhostLock-TempRoot">
 
 ---
 ## CVE-2026-43494 ()
@@ -16000,6 +16012,8 @@
 - [centillex-labs/phpdec2026scan](https://github.com/centillex-labs/phpdec2026scan)	<img alt="forks" src="https://img.shields.io/github/forks/centillex-labs/phpdec2026scan">	<img alt="stars" src="https://img.shields.io/github/stars/centillex-labs/phpdec2026scan">
 - [Anton-Barinov/php2shell-patches](https://github.com/Anton-Barinov/php2shell-patches)	<img alt="forks" src="https://img.shields.io/github/forks/Anton-Barinov/php2shell-patches">	<img alt="stars" src="https://img.shields.io/github/stars/Anton-Barinov/php2shell-patches">
 - [h0p3sf4ll/CVE-2026-151070-Remote-Check](https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check)	<img alt="forks" src="https://img.shields.io/github/forks/h0p3sf4ll/CVE-2026-151070-Remote-Check">	<img alt="stars" src="https://img.shields.io/github/stars/h0p3sf4ll/CVE-2026-151070-Remote-Check">
+- [voidfnc/cve-2026-151070-poc](https://github.com/voidfnc/cve-2026-151070-poc)	<img alt="forks" src="https://img.shields.io/github/forks/voidfnc/cve-2026-151070-poc">	<img alt="stars" src="https://img.shields.io/github/stars/voidfnc/cve-2026-151070-poc">
+- [ys0816/php56-security-backports-rpm](https://github.com/ys0816/php56-security-backports-rpm)	<img alt="forks" src="https://img.shields.io/github/forks/ys0816/php56-security-backports-rpm">	<img alt="stars" src="https://img.shields.io/github/stars/ys0816/php56-security-backports-rpm">
 
 ---
 ## CVE-2026-151056 ()
