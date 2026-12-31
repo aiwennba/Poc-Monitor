@@ -3336,6 +3336,12 @@
 - [cybertechajju/cve-2025-57819](https://github.com/cybertechajju/cve-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/cybertechajju/cve-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/cybertechajju/cve-2025-57819">
 - [Sucuri-Labs/CVE-2025-57819-ioc-check](https://github.com/Sucuri-Labs/CVE-2025-57819-ioc-check)	<img alt="forks" src="https://img.shields.io/github/forks/Sucuri-Labs/CVE-2025-57819-ioc-check">	<img alt="stars" src="https://img.shields.io/github/stars/Sucuri-Labs/CVE-2025-57819-ioc-check">
 - [iamrajkumar1995/cve-2025-5781_FreePBX](https://github.com/iamrajkumar1995/cve-2025-5781_FreePBX)	<img alt="forks" src="https://img.shields.io/github/forks/iamrajkumar1995/cve-2025-5781_FreePBX">	<img alt="stars" src="https://img.shields.io/github/stars/iamrajkumar1995/cve-2025-5781_FreePBX">
+- [batj44/CVE-2025-57819-freepbx-Unauth-RCE](https://github.com/batj44/CVE-2025-57819-freepbx-Unauth-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/batj44/CVE-2025-57819-freepbx-Unauth-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/batj44/CVE-2025-57819-freepbx-Unauth-RCE">
+- [r3vpwnx/CVE-2025-57819](https://github.com/r3vpwnx/CVE-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/r3vpwnx/CVE-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/r3vpwnx/CVE-2025-57819">
+- [donggle0802/cve-2025-57819](https://github.com/donggle0802/cve-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/donggle0802/cve-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/donggle0802/cve-2025-57819">
+- [Wayang1337/CVE-2025-57819](https://github.com/Wayang1337/CVE-2025-57819)	<img alt="forks" src="https://img.shields.io/github/forks/Wayang1337/CVE-2025-57819">	<img alt="stars" src="https://img.shields.io/github/stars/Wayang1337/CVE-2025-57819">
+- [shivammittal2403/cve-2025-57819-freepbx-range](https://github.com/shivammittal2403/cve-2025-57819-freepbx-range)	<img alt="forks" src="https://img.shields.io/github/forks/shivammittal2403/cve-2025-57819-freepbx-range">	<img alt="stars" src="https://img.shields.io/github/stars/shivammittal2403/cve-2025-57819-freepbx-range">
+- [SamWang8891/CVE-2025-57819-poc](https://github.com/SamWang8891/CVE-2025-57819-poc)	<img alt="forks" src="https://img.shields.io/github/forks/SamWang8891/CVE-2025-57819-poc">	<img alt="stars" src="https://img.shields.io/github/stars/SamWang8891/CVE-2025-57819-poc">
 
 ---
 ## CVE-2025-57773 ()
