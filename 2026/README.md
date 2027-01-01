@@ -15217,6 +15217,11 @@
 - [sbani/CVE-2026-162896-PoC](https://github.com/sbani/CVE-2026-162896-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/sbani/CVE-2026-162896-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/sbani/CVE-2026-162896-PoC">
 
 ---
+## CVE-2026-162826 ()
+> 
+- [superslop/CVE-2026-162826](https://github.com/superslop/CVE-2026-162826)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-162826">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-162826">
+
+---
 ## CVE-2026-162819 ()
 > 
 - [superslop/CVE-2026-162819](https://github.com/superslop/CVE-2026-162819)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-162819">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-162819">
@@ -15245,6 +15250,11 @@
 ## CVE-2026-16265 ()
 > 
 - [ghoxtbyte/CVE-2026-16265](https://github.com/ghoxtbyte/CVE-2026-16265)	<img alt="forks" src="https://img.shields.io/github/forks/ghoxtbyte/CVE-2026-16265">	<img alt="stars" src="https://img.shields.io/github/stars/ghoxtbyte/CVE-2026-16265">
+
+---
+## CVE-2026-162448 ()
+> 
+- [Nexxus67/cve-2026-162448](https://github.com/Nexxus67/cve-2026-162448)	<img alt="forks" src="https://img.shields.io/github/forks/Nexxus67/cve-2026-162448">	<img alt="stars" src="https://img.shields.io/github/stars/Nexxus67/cve-2026-162448">
 
 ---
 ## CVE-2026-162442 ()
@@ -21070,6 +21080,11 @@
 ## CVE-2026-109883 ()
 > 
 - [Z6ugl6u/elementor-cve-2026-109883-poc](https://github.com/Z6ugl6u/elementor-cve-2026-109883-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Z6ugl6u/elementor-cve-2026-109883-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Z6ugl6u/elementor-cve-2026-109883-poc">
+
+---
+## CVE-2026-109880 ()
+> 
+- [synapes620/CVE-2026-109880](https://github.com/synapes620/CVE-2026-109880)	<img alt="forks" src="https://img.shields.io/github/forks/synapes620/CVE-2026-109880">	<img alt="stars" src="https://img.shields.io/github/stars/synapes620/CVE-2026-109880">
 
 ---
 ## CVE-2026-109722 ()
