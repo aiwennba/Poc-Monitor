@@ -15211,6 +15211,11 @@
 - [superslop/CVE-2026-163905](https://github.com/superslop/CVE-2026-163905)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-163905">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-163905">
 
 ---
+## CVE-2026-163803 ()
+> 
+- [YongSheng109/CVE-2026-163803](https://github.com/YongSheng109/CVE-2026-163803)	<img alt="forks" src="https://img.shields.io/github/forks/YongSheng109/CVE-2026-163803">	<img alt="stars" src="https://img.shields.io/github/stars/YongSheng109/CVE-2026-163803">
+
+---
 ## CVE-2026-163740 ()
 > 
 - [superslop/CVE-2026-163740](https://github.com/superslop/CVE-2026-163740)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-163740">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-163740">
@@ -15284,6 +15289,11 @@
 ## CVE-2026-162745 ()
 > 
 - [Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass](https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass)	<img alt="forks" src="https://img.shields.io/github/forks/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass">	<img alt="stars" src="https://img.shields.io/github/stars/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass">
+
+---
+## CVE-2026-162674 ()
+> 
+- [n4n45h1/CVE-2026-162674](https://github.com/n4n45h1/CVE-2026-162674)	<img alt="forks" src="https://img.shields.io/github/forks/n4n45h1/CVE-2026-162674">	<img alt="stars" src="https://img.shields.io/github/stars/n4n45h1/CVE-2026-162674">
 
 ---
 ## CVE-2026-16265 ()
@@ -16392,6 +16402,11 @@
 ## CVE-2026-14628 ()
 > 
 - [MESLIMOHAMEDM22005188/path-traversal-CVE-2026-14628](https://github.com/MESLIMOHAMEDM22005188/path-traversal-CVE-2026-14628)	<img alt="forks" src="https://img.shields.io/github/forks/MESLIMOHAMEDM22005188/path-traversal-CVE-2026-14628">	<img alt="stars" src="https://img.shields.io/github/stars/MESLIMOHAMEDM22005188/path-traversal-CVE-2026-14628">
+
+---
+## CVE-2026-146217 ()
+> 
+- [FuckYourAndroid/CVE-2026-146217](https://github.com/FuckYourAndroid/CVE-2026-146217)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-146217">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-146217">
 
 ---
 ## CVE-2026-145931 ()
